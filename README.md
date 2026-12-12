@@ -36,6 +36,7 @@ A curated list of community projects, tools, and resources for the **Scruple (`X
 
 ## Mining Pools
 
+- [Scruple.eu]([https://pool.shaving.kiwi/](https://scruple.eu/) - Scruple (`XSL`) mining pool.
 - [Argonpool](https://argonpool.com/xsl/) - Scruple (`XSL` / `℈`) PPLNS mining pool with 1% fee and hourly payouts.
 - [Mycelium.social Pool](https://pool.mycelium.social/) - Scruple (`XSL` / `℈`) PPLNS mining pool.
 - [Shaving Kiwi Pool](https://pool.shaving.kiwi/) - Scruple (`XSL`) mining pool.
