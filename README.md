@@ -5,6 +5,7 @@ A curated list of community projects, tools, and resources for the **Scruple (`X
 ## Contents
 
 - [Wallets](#wallets)
+- [Servers and Libraries](#servers-and-libraries)
 - [Exchanges](#exchanges)
 - [Pooling Coordinators](#pooling-coordinators)
 - [Mining Pools](#mining-pools)
@@ -20,6 +21,10 @@ A curated list of community projects, tools, and resources for the **Scruple (`X
 
 - [Scruple Android](https://github.com/scruple-money/scruple-android) - Official non-custodial Android HD wallet, RandomX mobile miner, and JSON-RPC node manager.
 - [Scruple Core GUI & CLI](https://github.com/scruple-money/scruple) - Official desktop GUI and CLI wallet bundled with the full node.
+
+## Servers and Libraries
+
+- [Electuary](https://electuary.xyz) - Electrum-style server and Rust client library for building apps on Scruple (`XSL`) without running a full node. Unlike Electrum, the server isn't told which addresses you're interested in. Early release, unaudited ([GitHub](https://github.com/Letdown2491/electuary)).
 
 ## Exchanges
 
