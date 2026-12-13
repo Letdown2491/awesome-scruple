@@ -36,7 +36,7 @@ A curated list of community projects, tools, and resources for the **Scruple (`X
 - [Mycelium.social Pool](https://pool.mycelium.social/) - Scruple (`XSL` / `℈`) PPLNS mining pool.
 - [Shaving Kiwi Pool](https://pool.shaving.kiwi/) - Scruple (`XSL`) mining pool.
 - [Scruple.eu](https://scruple.eu/) - Scruple (`XSL`) mining pool.
-- [GrainsReaper](https://pool.grainsreaper.com) - Scruple (`XSL` / `℈`) PPLNS mining pool with .9% fee.
+- [GrainsReaper](https://pool.grainsreaper.com) - Scruple (`XSL` / `℈`) PPLNS mining pool with .9% fee. 0.001 XSL payouts.
 
 ## Block Explorers
 
