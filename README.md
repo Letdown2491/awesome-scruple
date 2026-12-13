@@ -19,6 +19,7 @@ A curated list of community projects, tools, and resources for the **Scruple (`X
 
 ## Wallets
 
+- [Garner Wallet](https://github.com/Letdown2491/garner-wallet) - Community Android wallet for Scruple (`XSL`) that works without running a full node. Your phone works out which payments are yours, so servers aren't told your addresses. Built on [Electuary](https://electuary.xyz). Early release, unaudited ([APK](https://github.com/Letdown2491/garner-wallet/releases/latest)).
 - [Scruple Android](https://github.com/scruple-money/scruple-android) - Official non-custodial Android HD wallet, RandomX mobile miner, and JSON-RPC node manager.
 - [Scruple Core GUI & CLI](https://github.com/scruple-money/scruple) - Official desktop GUI and CLI wallet bundled with the full node.
 
@@ -36,6 +37,7 @@ A curated list of community projects, tools, and resources for the **Scruple (`X
 - [Mycelium.social Pool](https://pool.mycelium.social/) - Scruple (`XSL` / `℈`) PPLNS mining pool.
 - [Shaving Kiwi Pool](https://pool.shaving.kiwi/) - Scruple (`XSL`) mining pool.
 - [Scruple.eu](https://scruple.eu/) - Scruple (`XSL`) mining pool.
+- [GrainsReaper](https://pool.grainsreaper.com) - Scruple (`XSL` / `℈`) PPLNS mining pool with .9% fee. 0.001 XSL payouts.
 - [spool.99kb.zip](https://spool.99kb.zip/) - Whoever's Scruple (`XSL`) Pool.
 
 ## Block Explorers
@@ -55,7 +57,7 @@ A curated list of community projects, tools, and resources for the **Scruple (`X
 
 ## Servers and Libraries
 
-- [Electuary](https://electuary.xyz) - Electrum-style server and Rust client library for building apps on Scruple (`XSL`) without running a full node. Unlike Electrum, the server isn't told which addresses you're interested in. Early release, unaudited ([GitHub](https://github.com/Letdown2491/electuary)).
+- [Electuary](https://electuary.xyz) - Electrum-style server with Rust and Kotlin client libraries for building apps on Scruple (`XSL`) without running a full node. Unlike Electrum, the server isn't told which addresses you're interested in. Early release, unaudited ([GitHub](https://github.com/Letdown2491/electuary)).
 
 ## Self-Hosted Packages
 
