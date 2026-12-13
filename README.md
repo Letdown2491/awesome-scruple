@@ -36,6 +36,7 @@ A curated list of community projects, tools, and resources for the **Scruple (`X
 - [Mycelium.social Pool](https://pool.mycelium.social/) - Scruple (`XSL` / `℈`) PPLNS mining pool.
 - [Shaving Kiwi Pool](https://pool.shaving.kiwi/) - Scruple (`XSL`) mining pool.
 - [Scruple.eu](https://scruple.eu/) - Scruple (`XSL`) mining pool.
+- [spool.99kb.zip](https://spool.99kb.zip/) - Whoever's Scruple (`XSL`) Pool
 
 ## Block Explorers
 
