@@ -46,7 +46,7 @@ A curated list of community projects, tools, and resources for the **Scruple (`X
 - [Scruple Dashboard](https://scruple.hashboards.com/) - Live Scruple (`XSL`) network statistics including supply, blocks, mining, and mempool.
 
 ## Faucets
-- [Graindrop](https://github.com/scuba323/graindrop) - Zero-dependency Scruple (`XSL` / `℈`) faucet with Bech32m validation, Hashcash PoW anti-spam, and `window.scruple` support.
+- [Graindrop](https://github.com/scuba323/graindrop) - Self-hosted Scruple (`XSL` / `℈`) faucet with Bech32m validation, PoW anti-spam, Nostr WoT gating, and nsite support.
 
 ## Payment Gateways
 
